@@ -1,7 +1,7 @@
 {
   "name": "kdtree",
   "version": "0.1.0",
-  "description": "",
+  "description": "A fast, lightweight, and memory-efficient KD-tree implementation in TypeScript for k-nearest neighbor (k-NN) and radius search.",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
